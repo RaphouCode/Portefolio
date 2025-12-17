@@ -1,0 +1,87 @@
+{
+    "meta": {
+        "title": "Raphaël Boullard | Creative Developer",
+        "description": "Raphaël Boullard's Portfolio: Web Developer, 3D Designer and Digital Creator."
+    },
+    "hero": {
+        "name": "Raphaël Boullard",
+        "subtitle": "Creative Developer & Hybrid Designer",
+        "badges": {
+            "webMobile": "Fullstack Dev",
+            "marketing": "Brand & Design",
+            "visuals": "3D & Creative"
+        }
+    },
+    "projects": {
+        "clothing": {
+            "title": "Alt8K - Techwear Brand",
+            "category": "Fullstack & Branding",
+            "description": "Complete creation of a premium streetwear brand: Identity, UI/UX and Prototype.",
+            "detailedDescription": "Creation project for 'Alt8K', a fictional premium streetwear brand inspired by Nepal, fusing functional (mountain) style with urban aesthetics.\n\nThe major challenge: Translating the technical and spiritual DNA of the brand into a coherent visual identity (Logo, Web Design). The interface needed to breathe the solidity of the mountain and the modernity of the city.\n\nThis 'End-to-End' project allowed me to master the complete production chain, from marketing strategy to code implementation, reinforcing my global product vision."
+        },
+        "architecture": {
+            "title": "Dystopian Architecture",
+            "category": "3D Art & Concept",
+            "description": "Futuristic architectural concept. Transition from industrial CAD to artistic 3D.",
+            "detailedDescription": "Design and modeling of a dystopian futuristic style building. Unlike my usual mechanical CAD habits (SolidWorks, Fusion360), this project aimed for emotion and pure aesthetics.\n\nThe challenge: Breaking away from the millimeter precision of engineering to embrace Blender's artistic freedom. I had to relearn how to see shapes for their visual impact rather than their function.\n\nResult: A true passion for artistic 3D and a unique ability to mix technical rigor with visual creativity."
+        },
+        "photography": {
+            "title": "Polyvia Event",
+            "category": "Photography & Direction",
+            "description": "Immersive coverage: CEOs and Firefighters in action. Managing difficult conditions.",
+            "detailedDescription": "Photo coverage of a unique event where leaders from the plastics industry (Polyvia) were testing rescue equipment in real conditions.\n\nThe challenge: Shooting in the heat, noise and chaos of action, while capturing precise moments of teamwork and intense concentration, without interfering with maneuvers.\n\nContribution: This project sharpened my sense of anticipation, my communication under stress and my ability to find the perfect frame in a chaotic environment."
+        },
+        "ticketApp": {
+            "title": "Concert Ticket App",
+            "category": "UI/UX Mobile",
+            "description": "Ticketing application. Balance between visual aesthetics and UX fluidity.",
+            "detailedDescription": "Design of a mobile application dedicated to concert ticket purchases. The goal was to modernize the often frustrating buying experience.\n\nThe challenge: The design had to be visually impactful (to sell the dream) but the UX had to remain radically simple for quick purchases.\n\nResult: Increased mastery of User Flows and modern mobile design principles, ensuring intuitive navigation without sacrificing style."
+        },
+        "magazine": {
+            "title": "Italia Magazine",
+            "category": "Editorial Design",
+            "description": "Fashion & culture editorial layout. Mastery of grids and typography.",
+            "detailedDescription": "Graphic creation of a fashion magazine centered on Italy. After exploring post-apocalyptic themes, I pivoted to this aesthetic for its visual richness.\n\nThe challenge: First professional use of InDesign. Managing text density while keeping an airy and elegant layout was essential.\n\nContribution: This is the first pure design project I'm fully proud of. I acquired typographic rigor and a deep understanding of layout grids."
+        }
+    },
+    "tags": {
+        "marketing": "Marketing",
+        "uiux": "UI/UX",
+        "prototyping": "Prototyping",
+        "blender": "Blender/3D",
+        "rendering": "Rendering",
+        "architecture": "Architecture",
+        "photography": "Photography",
+        "creativeDirection": "Creative Direction",
+        "videoProd": "Video Prod",
+        "webDev": "Web Dev",
+        "clientWork": "Client Work",
+        "graphicDesign": "Graphic Design",
+        "editorial": "Editorial",
+        "mobileDesign": "Mobile Design"
+    },
+    "skills": {
+        "title": "Tech Stack",
+        "coreStack": "Core Stack",
+        "creativeTools": "Creative Tools"
+    },
+    "contact": {
+        "title": "Let's Collaborate",
+        "description": "Have a project in mind? Reach out and let's create something amazing together.",
+        "email": "b.raphaelmail@gmail.com",
+        "copy": "Copy email",
+        "copied": "Copied!",
+        "hint": "Click to copy email"
+    },
+    "languageSwitcher": {
+        "fr": "FR",
+        "en": "EN"
+    },
+    "modal": {
+        "close": "Close",
+        "previous": "Previous",
+        "next": "Next",
+        "aboutProject": "About the project",
+        "viewProject": "View project"
+    }
+}

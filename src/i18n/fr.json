@@ -1,0 +1,87 @@
+{
+    "meta": {
+        "title": "Raphaël Boullard | Développeur Créatif",
+        "description": "Portfolio de Raphaël Boullard : Développeur Web, Designer 3D et Créateur Numérique."
+    },
+    "hero": {
+        "name": "Raphaël Boullard",
+        "subtitle": "Développeur Créatif & Designer Hybride",
+        "badges": {
+            "webMobile": "Dev Fullstack",
+            "marketing": "Marque & Design",
+            "visuals": "3D & Créatif"
+        }
+    },
+    "projects": {
+        "clothing": {
+            "title": "Alt8K - Marque Techwear",
+            "category": "Fullstack & Branding",
+            "description": "Création complète d'une marque de streetwear premium : Identité, UI/UX et Prototype.",
+            "detailedDescription": "Projet de création de 'Alt8K', une marque fictive de streetwear premium inspirée par le Népal, fusionnant le style fonctionnel (montagne) et l'esthétique urbaine.\n\nLe défi majeur : Traduire l'ADN technique et spirituel de la marque en une identité visuelle cohérente (Logo, Web Design). Il fallait que l'interface respire la solidité de la montagne et la modernité de la ville.\n\nCe projet 'End-to-End' m'a permis de maîtriser la chaîne de production complète, de la stratégie marketing à l'implémentation du code, renforçant ma vision globale du produit."
+        },
+        "architecture": {
+            "title": "Architecture Dystopique",
+            "category": "Art 3D & Concept",
+            "description": "Concept architectural futuriste. Transition du CAD industriel vers la 3D artistique.",
+            "detailedDescription": "Conception et modélisation d'un bâtiment au style dystopique futuriste. Contrairement à mes habitudes en CAD mécanique (SolidWorks, Fusion360), ce projet visait l'émotion et l'esthétique pure.\n\nLe challenge : Sortir de la rigueur millimétrée de l'ingénierie pour embrasser la liberté artistique de Blender. J'ai dû réapprendre à voir les formes pour leur impact visuel plutôt que leur fonction.\n\nRésultat : Une véritable passion pour la 3D artistique et une capacité unique à mixer rigueur technique et créativité visuelle."
+        },
+        "photography": {
+            "title": "Événement Polyvia",
+            "category": "Photo & Direction",
+            "description": "Reportage immersif : CEOs et Pompiers en action. Gestion de conditions difficiles.",
+            "detailedDescription": "Couverture photo d'un événement unique où des dirigeants de l'industrie plastique (Polyvia) testaient du matériel de secourisme en conditions réelles.\n\nLe défi : Shooter dans la chaleur, le bruit et le chaos de l'action, tout en capturant des moments précis d'entraide et de concentration intense, sans gêner les manœuvres.\n\nApport : Ce projet a affûté mon sens de l'anticipation, ma communication en situation de stress et ma capacité à trouver le cadre parfait dans un environnement désordonné."
+        },
+        "ticketApp": {
+            "title": "App Billetterie Concert",
+            "category": "UI/UX Mobile",
+            "description": "Application de billetterie. Équilibre entre esthétique visuelle et fluidité UX.",
+            "detailedDescription": "Design d'une application mobile dédiée à l'achat de places de concert. L'objectif était de moderniser l'expérience d'achat souvent frustrante.\n\nLe défi : Le design devait être visuellement impactant (pour vendre du rêve) mais l'UX devait rester radicalement simple pour l'achat rapide.\n\nRésultat : Une maîtrise accrue des parcours utilisateurs (User Flows) et des principes de design mobile modernes, garantissant une navigation intuitive sans sacrifier le style."
+        },
+        "magazine": {
+            "title": "Magazine Italia",
+            "category": "Design Éditorial",
+            "description": "Mise en page éditoriale mode & culture. Maîtrise des grilles et de la typographie.",
+            "detailedDescription": "Création graphique d'un magazine de mode centré sur l'Italie. Après avoir exploré des thèmes post-apocalyptiques, j'ai pivoté vers cette esthétique pour sa richesse visuelle.\n\nLe défi : Première utilisation professionnelle d'InDesign. Il fallait gérer la densité des textes tout en gardant une mise en page aérée et élégante.\n\nApport : C'est le premier projet de design pur dont je suis pleinement fier. J'y ai acquis une rigueur typographique et une compréhension profonde des grilles de mise en page."
+        }
+    },
+    "tags": {
+        "marketing": "Marketing",
+        "uiux": "UI/UX",
+        "prototyping": "Prototypage",
+        "blender": "Blender/3D",
+        "rendering": "Rendu",
+        "architecture": "Architecture",
+        "photography": "Photographie",
+        "creativeDirection": "Direction Créative",
+        "videoProd": "Prod Vidéo",
+        "webDev": "Dev Web",
+        "clientWork": "Travail Client",
+        "graphicDesign": "Design Graphique",
+        "editorial": "Éditorial",
+        "mobileDesign": "Design Mobile"
+    },
+    "skills": {
+        "title": "Stack Technique",
+        "coreStack": "Stack Principal",
+        "creativeTools": "Outils Créatifs"
+    },
+    "contact": {
+        "title": "Collaborons",
+        "description": "Vous avez un projet en tête ? Contactez-moi et créons quelque chose d'incroyable ensemble.",
+        "email": "b.raphaelmail@gmail.com",
+        "copy": "Copier l'email",
+        "copied": "Copié !",
+        "hint": "Cliquez pour copier l'email"
+    },
+    "languageSwitcher": {
+        "fr": "FR",
+        "en": "EN"
+    },
+    "modal": {
+        "close": "Fermer",
+        "previous": "Précédent",
+        "next": "Suivant",
+        "aboutProject": "À propos du projet",
+        "viewProject": "Voir le projet"
+    }
+}
